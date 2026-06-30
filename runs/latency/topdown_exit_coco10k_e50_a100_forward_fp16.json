@@ -1,0 +1,15 @@
+{
+  "weights": "runs/train/topdown_exit_coco10k_e50/weights/best_striped.pt",
+  "img": 640,
+  "batch": 1,
+  "device": "NVIDIA A100 80GB PCIe",
+  "precision": "fp16",
+  "warmup": 50,
+  "iters": 300,
+  "forward_ms_mean": 8.655316580136617,
+  "forward_ms_median": 8.684864044189453,
+  "forward_ms_p50": 8.69315242767334,
+  "forward_ms_p95": 9.341216087341309,
+  "forward_ms_min": 7.600319862365723,
+  "forward_ms_max": 11.03331184387207
+}

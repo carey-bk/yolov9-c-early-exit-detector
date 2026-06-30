@@ -1,0 +1,15 @@
+{
+  "cfg": "models/detect/yolov9-c-topdown-exit.yaml",
+  "img": 640,
+  "batch": 1,
+  "device": "NVIDIA RTX PRO 4500 Blackwell",
+  "precision": "fp16",
+  "warmup": 80,
+  "iters": 300,
+  "forward_ms_mean": 8.279761276245118,
+  "forward_ms_median": 8.135663986206055,
+  "forward_ms_p50": 8.136032104492188,
+  "forward_ms_p95": 8.86729621887207,
+  "forward_ms_min": 8.052831649780273,
+  "forward_ms_max": 9.509920120239258
+}

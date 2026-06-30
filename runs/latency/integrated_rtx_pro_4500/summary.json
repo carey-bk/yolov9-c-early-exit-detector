@@ -1,0 +1,146 @@
+{
+  "benchmark": "integrated early-exit latency, cfg-level forward only",
+  "device": "NVIDIA RTX PRO 4500 Blackwell",
+  "precision": "fp16",
+  "image_size": 640,
+  "batch": 1,
+  "runs": [
+    {
+      "run": "suite_run1",
+      "case": "original_full",
+      "p50_ms": 16.484479904174805,
+      "mean_ms": 16.548932819366456,
+      "p95_ms": 16.85456085205078,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "suite_run1",
+      "case": "early_exit_success",
+      "p50_ms": 8.004096031188965,
+      "mean_ms": 8.015906991958618,
+      "p95_ms": 8.128576278686523,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "suite_run1",
+      "case": "forced_continue_integrated",
+      "p50_ms": 19.60748863220215,
+      "mean_ms": 19.023916290283204,
+      "p95_ms": 20.072479248046875,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "suite_run2",
+      "case": "original_full",
+      "p50_ms": 17.09552001953125,
+      "mean_ms": 17.16488794326782,
+      "p95_ms": 17.696128845214844,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "suite_run2",
+      "case": "early_exit_success",
+      "p50_ms": 8.26899242401123,
+      "mean_ms": 8.309708013534546,
+      "p95_ms": 8.577823638916016,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "suite_run2",
+      "case": "forced_continue_integrated",
+      "p50_ms": 18.515647888183594,
+      "mean_ms": 18.533940418243407,
+      "p95_ms": 18.71843147277832,
+      "iters": 500,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "solo_reverse_300",
+      "case": "forced_continue_integrated",
+      "p50_ms": 18.681535720825195,
+      "mean_ms": 18.68988308588664,
+      "p95_ms": 18.768447875976562,
+      "iters": 300,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "solo_reverse_300",
+      "case": "original_full",
+      "p50_ms": 16.677120208740234,
+      "mean_ms": 16.808364696502686,
+      "p95_ms": 18.07257652282715,
+      "iters": 300,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    },
+    {
+      "run": "solo_reverse_300",
+      "case": "early_exit_success",
+      "p50_ms": 8.136032104492188,
+      "mean_ms": 8.279761276245118,
+      "p95_ms": 8.86729621887207,
+      "iters": 300,
+      "warmup": 80,
+      "device": "NVIDIA RTX PRO 4500 Blackwell",
+      "precision": "fp16"
+    }
+  ],
+  "aggregate_p50": {
+    "original_full": {
+      "p50_ms_values": [
+        16.484479904174805,
+        17.09552001953125,
+        16.677120208740234
+      ],
+      "median_of_runs_ms": 16.677120208740234,
+      "min_ms": 16.484479904174805,
+      "max_ms": 17.09552001953125
+    },
+    "early_exit_success": {
+      "p50_ms_values": [
+        8.004096031188965,
+        8.26899242401123,
+        8.136032104492188
+      ],
+      "median_of_runs_ms": 8.136032104492188,
+      "min_ms": 8.004096031188965,
+      "max_ms": 8.26899242401123
+    },
+    "forced_continue_integrated": {
+      "p50_ms_values": [
+        19.60748863220215,
+        18.515647888183594,
+        18.681535720825195
+      ],
+      "median_of_runs_ms": 18.681535720825195,
+      "min_ms": 18.515647888183594,
+      "max_ms": 19.60748863220215
+    }
+  },
+  "derived_from_median_of_runs": {
+    "exit_success_saves_ms_vs_full": 8.541088104248047,
+    "exit_success_speedup_vs_full": 2.0497854475687496,
+    "forced_continue_extra_ms_vs_full": 2.004415512084961,
+    "forced_continue_slowdown_vs_full": 1.1201895463363318
+  }
+}

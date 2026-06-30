@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "count": 5000,
+    "entropy_mean": 0.02474734151846892,
+    "entropy_std": 0.059619440244176466,
+    "entropy_min": 4.791487010596065e-06,
+    "entropy_p10": 0.000224878285658102,
+    "entropy_p25": 0.0011016389065783112,
+    "entropy_p50": 0.004256508505913107,
+    "entropy_p75": 0.01538707692969891,
+    "entropy_p90": 0.06961403825319808,
+    "entropy_max": 0.6319415783310622,
+    "confidence_mean": 0.8456929820000001,
+    "confidence_p10": 0.6582,
+    "confidence_p25": 0.83008,
+    "confidence_p50": 0.901615,
+    "confidence_p75": 0.93457,
+    "confidence_p90": 0.95801,
+    "raw_conf_mean": 0.8460262279510498,
+    "corr_conf_entropy": -0.580112870913851
+  },
+  "histogram": [
+    {
+      "entropy_bin": "[0.0,0.5)",
+      "count": 4992,
+      "ratio": 0.9984,
+      "mean_confidence": 0.8468100500801282
+    },
+    {
+      "entropy_bin": "[0.5,0.6)",
+      "count": 7,
+      "ratio": 0.0014,
+      "mean_confidence": 0.12830285714285714
+    },
+    {
+      "entropy_bin": "[0.6,0.7)",
+      "count": 1,
+      "ratio": 0.0002,
+      "mean_confidence": 0.29102
+    },
+    {
+      "entropy_bin": "[0.7,0.8)",
+      "count": 0,
+      "ratio": 0.0,
+      "mean_confidence": NaN
+    },
+    {
+      "entropy_bin": "[0.8,0.9)",
+      "count": 0,
+      "ratio": 0.0,
+      "mean_confidence": NaN
+    },
+    {
+      "entropy_bin": "[0.9,1.0]",
+      "count": 0,
+      "ratio": 0.0,
+      "mean_confidence": NaN
+    }
+  ]
+}

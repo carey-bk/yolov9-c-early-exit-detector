@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Large datasets and generated outputs
+data/coco/
+data/images/
+data/labels/
+backups/
+runs/
+weights/*.pt
+weights/*.pth
+weights/*.onnx
+
+# Logs and temporary files
+*.log
+*.tmp
+wandb/
+tensorboard/
+
+# Local-only notes and interview prep
+notes/10_handoff_summary.md
+reports/interview_reading_guide_zh.md

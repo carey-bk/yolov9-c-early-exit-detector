@@ -1,0 +1,43 @@
+{
+  "img": 640,
+  "batch": 1,
+  "device": "NVIDIA RTX PRO 4500 Blackwell",
+  "precision": "fp16",
+  "warmup": 80,
+  "iters": 500,
+  "cases": {
+    "original_full": {
+      "cfg": "models/detect/yolov9-c.yaml",
+      "forward_ms_mean": 16.548932819366456,
+      "forward_ms_median": 16.484447479248047,
+      "forward_ms_p50": 16.484479904174805,
+      "forward_ms_p95": 16.85456085205078,
+      "forward_ms_min": 16.314592361450195,
+      "forward_ms_max": 17.202688217163086
+    },
+    "early_exit_success": {
+      "cfg": "models/detect/yolov9-c-topdown-exit.yaml",
+      "forward_ms_mean": 8.015906991958618,
+      "forward_ms_median": 8.004079818725586,
+      "forward_ms_p50": 8.004096031188965,
+      "forward_ms_p95": 8.128576278686523,
+      "forward_ms_min": 7.92252779006958,
+      "forward_ms_max": 8.30128002166748
+    },
+    "forced_continue_integrated": {
+      "cfg": "models/detect/yolov9-c-integrated-topdown-exit.yaml",
+      "forward_ms_mean": 19.023916290283204,
+      "forward_ms_median": 19.60422420501709,
+      "forward_ms_p50": 19.60748863220215,
+      "forward_ms_p95": 20.072479248046875,
+      "forward_ms_min": 17.79871940612793,
+      "forward_ms_max": 21.603391647338867
+    }
+  },
+  "derived_p50": {
+    "exit_success_saves_ms_vs_full": 8.48038387298584,
+    "exit_success_speedup_vs_full": 2.059505513169877,
+    "forced_continue_extra_ms_vs_full": 3.1230087280273438,
+    "forced_continue_slowdown_vs_full": 1.1894514565325425
+  }
+}
